@@ -1,0 +1,36 @@
+{
+  "repo": "HP-Spectre-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP Spectre",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Spectre (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "spectre"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/Spectre/Spectre Pro x360 G2",
+      "slug": "hp-spectre-pro-x360-g2-efi",
+      "title_en": "HP Spectre Pro x360 G2",
+      "folder": "HP-Spectre-Pro-x360-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Spectre/Spectre x360 Convertible",
+      "slug": "hp-spectre-x360-convertible-efi",
+      "title_en": "HP Spectre x360 Convertible",
+      "folder": "HP-Spectre-x360-Convertible",
+      "version": "1.0.8"
+    }
+  ]
+}
