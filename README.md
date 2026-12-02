@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **HP Spectre Pro x360 G2** — [EFI Download](https://github.com/ocboot/HP-Spectre-Hackintosh-EFI/releases/download/latest/HP-Spectre-Pro-x360-G2-EFI.7z) · [Details](https://ocboot.com/hp-spectre-pro-x360-g2-efi/)
-- **HP Spectre x360 Convertible** — [EFI Download](https://github.com/ocboot/HP-Spectre-Hackintosh-EFI/releases/download/latest/HP-Spectre-x360-Convertible-EFI.7z) · [Details](https://ocboot.com/hp-spectre-x360-convertible-efi/)
+- **HP Spectre Pro x360 G2** — [EFI Download](https://github.com/ocboot/HP-Spectre-Hackintosh-EFI/releases/download/latest/HP-Spectre-Pro-x360-G2-EFI.7z) · [Details](https://ocboot.com/hp-spectre-pro-x360-g2-hackintosh-efi/)
+- **HP Spectre x360 Convertible** — [EFI Download](https://github.com/ocboot/HP-Spectre-Hackintosh-EFI/releases/download/latest/HP-Spectre-x360-Convertible-EFI.7z) · [Details](https://ocboot.com/hp-spectre-x360-convertible-hackintosh-efi/)
 
 ## Installation Guide
 
